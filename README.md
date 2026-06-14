@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+I work at a very large financial instutution primarily as a program manager, managing stakeholders and resources for multiple projects across various time zomes.  I have additional roles that come into play as needed.
+With the advent of Gen AI, traditional PM/BA roles are being redefined, and will continue to do so in the future. With my developer background and role as a BA, 
+
+I decided to revisit my github to start documenting my exploration into this interesting world of LLM and it's facets, since personal projects obviously have more freedom to explore and break/rebuild things.
+
+
+This is going to be my learning journey, and I hope you come along!
+
+
 <!--
 **shubhasen/shubhasen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
